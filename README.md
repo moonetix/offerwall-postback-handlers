@@ -33,7 +33,7 @@ No frameworks and no packages to install. Each handler is one file you can read 
 
 ## Quick start
 
-You need your postback secret key. Find it on the Postback page of your [Moonetix dashboard](https://moonetix.com/register?from=github-offerwall-postback-handlers).
+You need your postback secret key. Find it in your [Moonetix dashboard](https://moonetix.com/register?from=github-offerwall-postback-handlers), in the Postback section of your offerwall.
 
 ```sh
 git clone https://github.com/moonetix/offerwall-postback-handlers.git
@@ -46,7 +46,7 @@ cd node && npm start            # or: cd python && python3 handler.py
                                 # or: cd php && php -S 127.0.0.1:8080 -t public
 ```
 
-The handler now answers on `http://127.0.0.1:8080/postback` (PHP: `/postback.php`). Put it behind your web server with HTTPS, then save this postback URL on the Postback page of your dashboard:
+The handler now answers on `http://127.0.0.1:8080/postback` (PHP: `/postback.php`). Put it behind your web server with HTTPS, then save this postback URL in the Postback section of your offerwall:
 
 ```text
 https://yoursite.com/postback?user={user_id}&tx={transaction_id}&event={event_id}&status={status}&reward={reward}&payout={payout}&hash={hash}
@@ -156,8 +156,8 @@ Example: `tx_1001:42:150:1`. Use the values exactly as they arrive, after URL de
 
 When your handler runs on a public HTTPS URL:
 
-1. Save your postback URL on the Postback page of your dashboard.
-2. Open Offerwalls, your offerwall, Integration, and click **Send a test postback**. You can also send one from the Postback page.
+1. Save your postback URL in the Postback section of your offerwall.
+2. Open Offerwalls, your offerwall, Integration, and click **Send a test postback**. You can also send one from the Postback section.
 3. Pick a user ID, a status, and a payout. The result window shows what your server answered. Every attempt is also listed under Reports, Postbacks.
 4. Send status 1, then status 2 for the same user. Check that the balance goes up and back down.
 
